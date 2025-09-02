@@ -12,11 +12,17 @@
     "prepare": "husky"
   },
   "dependencies": {
+    "@event-calendar/core": "^4.5.2",
+    "@event-calendar/day-grid": "^3.12.0",
+    "@event-calendar/list": "^3.12.0",
+    "@event-calendar/time-grid": "^3.12.0",
+    "date-fns": "^4.1.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
   },
   "devDependencies": {
     "@eslint/js": "^9.33.0",
+    "@types/event-calendar__core": "^4.4.0",
     "@types/react": "^19.1.10",
     "@types/react-dom": "^19.1.7",
     "@vitejs/plugin-react": "^5.0.0",
