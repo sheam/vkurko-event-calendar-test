@@ -40,9 +40,10 @@ This template provides a minimal setup to get React working in Vite with HMR and
 - dist size: 397k (+192k)
 - node_modules size: 147M
 
-### Post Event-Calendar Size
+### Post Event-Calendar (VKURKO) Size
 
 - asset file size: 260.91k (+72k)
 - dist size: 289k (84+k)
 - node_modules size: 154M
-- modules: 474
+- modules: 447
+- modules: 447
